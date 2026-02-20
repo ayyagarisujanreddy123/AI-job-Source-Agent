@@ -1,0 +1,22 @@
+# Environments
+.env
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# IDEs / Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+agent_errors.log
+
+# Generated output files
+job_sources_output.csv

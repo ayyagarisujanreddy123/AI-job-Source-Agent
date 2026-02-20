@@ -1,0 +1,8 @@
+# AI Job Source Agent — Python Dependencies
+playwright>=1.40.0
+httpx>=0.25.0
+beautifulsoup4>=4.12.0
+pandas>=2.1.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+google-search-results>=2.4.2
